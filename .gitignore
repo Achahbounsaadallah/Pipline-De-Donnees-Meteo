@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual env
+.venv/
+
+# VSCode
+.vscode/
+.vscode-server/
+
+# System
+.cache/
+.aws/
+.azure/
+.bash_history
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+
+# Data (optionnel)
+data/

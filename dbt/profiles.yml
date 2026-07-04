@@ -1,0 +1,12 @@
+my_project:
+  outputs:
+    dev:
+      dbname: db_weather_data
+      host: db
+      pass: saad123
+      port: 5432
+      schema: dev
+      threads: 4
+      type: postgres
+      user: postgres
+  target: dev
